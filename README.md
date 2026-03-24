@@ -8,10 +8,7 @@
 
 Official implementation of the paper:
 
-> **HYDRA: Hybrid Yields from Deep Representations and Attention — An Explainable Graph-Boosting Framework for Water Quality Prediction**  
-> Hamed K. M. Mounchikpou, Alain B. Bomgni, Hafiz M. Ali, David G. Zanfack, Waleed Ejaz, Clémentin Tayou D., Etienne G. Zohim  
-> *Submitted to Springer — [Journal Name], 2026*
-
+> **HYDRA: Hybrid Yields from Deep Representations and Attention — An Explainable Graph-Boosting Framework for Water Quality Prediction** 
 ---
 
 ## Overview
@@ -135,26 +132,7 @@ Each notebook is self-contained and covers:
 
 ---
 
-## Citation
 
-If you use HYDRA in your research, please cite:
-
-```bibtex
-@article{mounchikpou2026hydra,
-  author  = {Mounchikpou, Hamed K.\,M. and Bomgni, Alain B. and
-             Ali, Hafiz M. and Zanfack, David G. and
-             Ejaz, Waleed and Tayou~D., Cl{\'e}mentin and
-             Zohim, Etienne G.},
-  title   = {{HYDRA}: Hybrid Yields from Deep Representations and
-             Attention --- An Explainable Graph-Boosting Framework
-             for Water Quality Prediction},
-  journal = {[Journal Name]},
-  year    = {2026},
-  note    = {Submitted}
-}
-```
-
----
 
 ## License
 
